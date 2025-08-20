@@ -1,0 +1,18 @@
+<svg width="64" height="24" viewBox="0 0 64 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-8" y="-8" width="80" height="40"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(4px);clip-path:url(#bgblur_0_0_1_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="8">
+<rect width="64" height="24" rx="12" fill="black" fill-opacity="0.05"/>
+<rect x="0.5" y="0.5" width="63" height="23" rx="11.5" stroke="black" stroke-opacity="0.5"/>
+</g>
+<path d="M48 15.75C50.0711 15.75 51.75 14.0711 51.75 12C51.75 9.92893 50.0711 8.25 48 8.25C45.9289 8.25 44.25 9.92893 44.25 12C44.25 14.0711 45.9289 15.75 48 15.75Z" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48 6.25V5" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43.9312 7.9313L43.0499 7.05005" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42.25 12H41" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43.9312 16.0688L43.0499 16.9501" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48 17.75V19" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52.0687 16.0688L52.95 16.9501" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53.75 12H55" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52.0687 7.9313L52.95 7.05005" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<clipPath id="bgblur_0_0_1_clip_path" transform="translate(8 8)"><rect width="64" height="24" rx="12"/>
+</clipPath></defs>
+</svg>
